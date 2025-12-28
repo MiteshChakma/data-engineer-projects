@@ -1,7 +1,7 @@
 import requests
 # phase 1: 
 # The base of the API tree
-API_URL = "https://kototietokanta.stat.fi/PXWeb/api/v1/en/Kototietokanta/tyokay/"
+API_URL = "https://kototietokanta.stat.fi/PXWeb/api/v1/en/Kototietokanta/tyokay/kansal/paa/"
 
 def check_Connection():
     print(f"Probing API Root: {API_URL}")
